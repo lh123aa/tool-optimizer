@@ -335,7 +335,7 @@ npm run test:coverage
 
 ## 许可证
 
-MIT
+PolyForm Noncommercial License 1.0.0（仅限非商业使用；商用需作者书面授权）
 
 ## 贡献
 
